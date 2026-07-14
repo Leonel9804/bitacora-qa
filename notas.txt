@@ -1,3 +1,4 @@
 El día de hoy aprendimos a como realizar cambios desde nuestra maquina
 Pero para eso teniamos primero que clonar el repositorio que nos mando el profesor y una vez clonado ya podiamos hacer cambios
 Pero para hacer el cambio el profesor tenia que darnos permiso a su repositorio y descargar las actualizaciones que mandaban los compañeros para que no hubiera conflictos.
+Creación de una nueva linea
