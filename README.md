@@ -1,1 +1,1 @@
-Bitácora QA - Leonel Pérez Martínez 
+Se crea un readme para verificar el estado del archivo
